@@ -1,0 +1,224 @@
+todo items & test cases
+
+//////////////////////////////////////////////////////////////////
+// Target
+
+- show workorders attached to:
+ 	- site
+ 	- machine
+ 	- tool
+
+- show the event name on the workorder
+
+- apply the document display panel to :
+	- site
+	- machine
+	- tool
+
+//////////////////////////////////////////////////////////////////
+// Done Today - and committed
+
+- dont be case sensitive on logins
+- on workorder, show the site / machine / tool / event
+- remove make/model from machine display, as we dont use it
+- dashboard list, show site / machine / tool
+
+//////////////////////////////////////////////////////////////////
+// Works in Progress
+
+- on site screen, edit user list
+- on site screen, user list, toggle btns to put people on the dist list for alerts / workorders
+- publish an
+
+- on SMS send, grab the reference retvals and store the SMS traffic against the DB
+- display comms history, including emails and SMSs
+
+- look at the whole UI again, from the point of view of a mobile user
+
+- admin user, hover over IP address, allow them to capture that and apply some rules such as :
+	- give it a name
+	- any other settings
+
+- be able to viev much more sys activity info on user sessions
+
+- QA scan and apply socket updaters everywhere needed
+
+- All updaters to refresh page data
+
+- All editable data to have AddNew btn and simple access
+
+- On user display, be able to dig into the log file and extract their HTTP history, either by IP or name
+
+- display machine images by serialnum, not database id
+
+//////////////////////////////////////////////////////////////////
+// Event and Workorder processing
+
+
+- edit alarm dist lists for each site
+
+- Global search
+
+- Be able to remove any doc
+
+- User manual
+
+- Full test cases and QA with doc attachments and doc pointers
+
+- On workorder entry, match people to site of event  (not just skill)
+
+- Update details of a live workorder (start date / duration / descr, etc ....) that is not yet complete,
+  then popup another dialog with :
+  	- list of participants with checkboxes. Select which one to send an email to
+  	- notes field to edit the contents of the update
+  	- submit btn to generate the email(s)
+
+
+- Add estimated costs to workorders, and include this data in reports
+
+- Once workorder is created, should lock down the details and not allow edits ?
+	** Better **
+	- if add new assignee, add them to the workorder, and generate a Workorder email for them
+	- if add new doc, then send the new doc out to existing participants for the existing workorders
+
+
+- Event search
+
+- WorkOrder search
+
+- Event list, toggle view all / open events
+
+- WorkOrder list, toggle view all / open workorders
+
+- Annotate WorkOrder as it progresses
+
+- Close off WorkOrder
+- Close off Event
+
+- On close workorder, close off event (if no other workorders pending)
+- On close event, clear tool (if no other events pending)
+- On clear tool, clear machine (if all tools on that machine are clear)
+- Allow user to edit the description of docs that are attached to the event
+
+- Be able to mark the workorder as acknowledged or accepted ...
+	Either manually by the site mgr, or by the tech logging in
+	and acknowledging the workorder
+
+- Raise an alarm for workorders that are not acknowledged after a set 
+	acceptable delay
+
+- On raise workorder, select people by site associated with the event
+
+- Raise an email alert for any events that are not actioned / converted to workorders within a reasonble timeframe
+
+- add auditing and activity logs to the workorders and events
+
+
+//////////////////////////////////////////////////////////////////
+// General Data Management
+
+- Edit parts that make up a tool
+
+- apply part edits to other machines of same type, in other sites, allowing some versioning
+
+
+//////////////////////////////////////////////////////////////////
+// Feature Mapping with FastMaint
+
+- "Task Templates" .. sort of have this with the notes and docs attached to each site / machine / tool
+
+
+//////////////////////////////////////////////////////////////////
+// Scheduling Maintenance
+
+
+- Allow the Site Mgr to maintain a Preventative Maint Schedule, with pre-canned 
+	workorders, and store these on the basis of :
+	- Per tool
+	- Per machine
+	- Per site
+
+- System shall report on suggested preventative maint that is due, either by
+	displaying the suggestions on the dashboard, the daily digest email, or 
+	raising a maint event automatically
+
+
+//////////////////////////////////////////////////////////////////
+// Ports
+
+- Port all WorkOrder and Event processing code and changes to Site Manager
+
+
+//////////////////////////////////////////////////////////////////
+// Reporting 
+
+- Email daily digest
+
+- User sub / unsub from daily digest email
+
+- Graphs as needed
+
+- Cost reporting, including estimated costs for work in progress, and estimated preventative maint costs
+  that are projected forward
+
+
+//////////////////////////////////////////////////////////////////
+// Code Refactors
+
+- All socket comms should be wrapped in channels
+
+
+//////////////////////////////////////////////////////////////////
+// Known bugs
+
+
+- On raise new issue, if you add a photo, and then back off from raising the issue,
+	this leaves an orphaned doc still temporarily attached to the event
+
+- CSS hover over lists loses any hilighting colors
+
+- Create workorder from event list attached to machine list does not default time to a sensible value ???
+  ... cant reproduce yet
+
+
+
+//////////////////////////////////////////////////////////////////
+// Done 
+
+- Notes field on w/order entry screen
+- With event document card list, stack the text under the image
+- With workorder document card list, stack the text under the image
+
+
+- Allow the Site Mgr to very easily create a new Event of type Preventative Maint,
+	which can be used to attach workorders to as needed
+
+- On site mgr or admin only ... raise issue modal dialog to have preventative maint option
+
+- Trace updating workorder .... 
+
+- Fill in time on displaying workorder
+
+- New workorder default start date no longer works ... fix
+
+- Add workorder to event, needs to reload event-workorder data	
+
+- With workorder document updates, refresh data and screen, the same
+	way that the event screen works
+
+- WorkOrder details not showing the time correctly
+
+- Some docs still have type "event" in place of "toolevent" 
+	(seems to be for docs that are supposed to be attached to a workordeg)
+
+- Add document to existing workorder ... tries to call /docs/toolevent
+
+- new workorder ... WO notes not appearing on WO initial email ??
+
+- add SMS gateway to config
+
+- on raise event, generate email and SMS to dist list by site
+
+- On raise new issue, if you add a photo, and then back off from raising the issue,
+	this leaves an orphaned doc still temporarily attached to the event
+ 

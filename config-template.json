@@ -1,0 +1,5 @@
+{
+	"Debug": false,
+	"DataSourceName": "user= password= dbname= sslmode=disable",
+	"WebPort": 8066
+}

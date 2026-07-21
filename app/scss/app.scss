@@ -1,0 +1,152 @@
+@import "lumx";
+//@import "neat";  
+//@import "base";
+
+@import "settings";
+
+@import "layout";
+@import "header";
+@import "sidebar";
+@import "main";
+@import "footer";
+@import "formly";
+@import "textAngular";
+@import "ng-wig";
+@import "machine";
+@import "c3";
+@import "tooltip";
+
+body {
+  font-family: 'Ubuntu', sans-serif; }
+
+// Now that everything is defined, provide last minute overrides for bits of CSS
+
+h1 {
+  font-size: 55px;
+  color: #024;
+}
+
+.data-table {
+  td {
+    a {
+      color: $indigo-500;
+      //cursor: context-menu;
+      cursor: help;
+    }
+  }
+}
+
+.data-table__selectable-row--is-selected th:first-child:before, .data-table__selectable-row--is-selected td:first-child:before {
+  background-color: $yellow-100;
+  //content: &#x2611;
+}
+
+.data-table__selectable-row--is-selected td { 
+  background-color: $yellow-50;   
+  //background-color: $blue-grey-100; 
+  //@include linear-gradient($palette_16, $palette_14);
+}
+
+.floor-main {
+  background-color: $black-2;
+}
+
+.floor-card {
+  display: flex;
+  //height: 300px;
+}
+
+.data-table {
+  th {
+      height: 56px;
+      @include font-size(16px);
+      font-weight: bold;
+      color: $black-2;
+      text-align: left;
+      white-space: nowrap;
+
+      i {
+          margin-right: $base-spacing-unit / 2;
+      }
+  }
+}
+
+.syslog-status-1 {
+  background-color: $green-A200;
+}
+.syslog-status-2 {
+  background-color: $amber-A200;
+}
+.syslog-status-3 {
+  background-color: $red-A200;
+}
+
+.sidebar {
+  background-color: $palette_4;
+}
+
+.age11 {
+  background-color: $deep-orange-900;
+}
+.age10 {
+  background-color: $orange-900;
+}
+.age9 {
+  background-color: $orange-800;
+}
+.age8 {
+  background-color: $orange-700;
+}
+.age7 {
+  background-color: $orange-600;
+}
+.age6 {
+  background-color: $orange-500;
+}
+.age5 {
+  background-color: $orange-400;
+}
+.age4 {
+  background-color: $orange-300;
+}
+.age3 {
+  background-color: $orange-200;
+}
+.age2 {
+  background-color: $orange-100;
+}
+.age1 {
+  background-color: $orange-50;
+}
+.age0 {
+  background-color: $green-50;
+}
+.age-2 {
+  background-color: $green-100;
+}
+.age-3 {
+  background-color: $green-200;
+}
+.age-4 {
+  background-color: $green-300;
+}
+.age-5 {
+  background-color: $green-400;
+}
+.age-6 {
+  background-color: $green-500;
+}
+.age-7 {
+  background-color: $green-600;
+}
+.age-8 {
+  background-color: $green-700;
+}
+.age-9 {
+  background-color: $green-800;
+}
+.age-10 {
+  background-color: $green-900;
+}
+
+

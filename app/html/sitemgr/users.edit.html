@@ -1,0 +1,89 @@
+<div class="main-section__title">
+  <i class="icon icon--xs icon--blue-grey icon--circled mdi mdi-account"></i>
+  User Details
+</div>
+
+<form name="editUser.form" ng-submit="editUser.submit()">
+
+<formly-form model="editUser.user" fields="editUser.formFields">
+
+<div flex-container="row">
+  <div class="toolbar">
+    <div class="toolbar__left">
+      <button type="button" class="btn btn--l btn--blue-grey btn--raised" ng-click="editUser.abort()" lx-ripple>
+        <i class="mdi mdi-chevron-left"> Back</i>
+      </button>
+    </div>
+    <div class="toolbar__right">
+      <button type="submit" ng-if="editUser.canEdit()"
+              class="btn btn--l btn--blue btn--raised" 
+              lx-ripple>
+                Save Details
+      </button>      
+    </div>
+  </div>
+</div>
+
+</formly-form>
+</form>
+
+<div class="card">
+  <lx-tabs>
+    <lx-tab heading="Notes">
+      <div class="card">
+        <textarea ng-wig="editUser.user.Notes" style="ul { list-style-type: circle; }"></textarea>
+      </div>
+    </lx-tab>
+
+    <lx-tab heading="Documents">
+    <form>
+      <div flex-container="row" flex-gutter="24">
+        <div flex-item="5">
+          <lx-text-field label="Description" >
+            <input type="text" ng-model="editUser.doc">
+          </lx-text-field>
+        </div>
+      </div>
+      <div flex-container="row" flex-gutter="24">
+          <div flex-item="10">
+            <lx-file-input label="Upload New Document ..." value="filename" change="editUser.upload(e)"></lx-file-input>
+          </div>
+          <div flex-item="2">
+            <div id="upload-progress">{{editUser.uploadProgress}}</div>          
+          </div>
+      </div>
+      <div class="data-table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th> Name</th>
+              <th> File</th>
+              <th> Size</th>
+              <th> Uploaded</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="data-table"
+                ng-repeat="row in editUser.docs">
+                  <td>{{row.Name}}</td>
+                  <td>
+                    <a ng-href="doc/{{row.ID}}" 
+                       target="_doc">
+                      {{row.Filename}}
+                    </a>
+                  </td>
+                  <td>{{row.Filesize}}</td>
+                  <td>{{row.Created}}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </form>
+    </lx-tab>
+
+    <lx-tab heading="WorkOrders">
+    </lx-tab>
+
+  </lx-tabs>
+</div>
+

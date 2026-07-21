@@ -1,0 +1,47 @@
+{
+  "name": "cmms",
+  "description": "CMMS",
+  "main": "cmms",
+  "authors": [
+    "SteveOC64 <steveoc64@gmail.com>"
+  ],
+  "license": "ISC",
+  "homepage": "https://github.com/steveoc64/cmms",
+  "moduleType": [
+    "amd"
+  ],
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components",
+    "build",
+    "SQL",
+    "app",
+    "test",
+    "tests"
+  ],
+  "dependencies": {
+    "lumx": "~0.3.96",
+    "angular-resource": "~1.4.8",
+    "neat": "~1.7.2",
+    "angular-ui-router": "~0.2.15",
+    "ngstorage": "~0.3.10",
+    "fastclick": "~1.0.6",
+    "angular-formly": "~7.3.4",
+    "angular-messages": "~1.4.8",
+    "angular-aria": "~1.4.8",
+    "angular-formly-templates-lumx": "~2.0.5",
+    "EpicEditor": "~0.2.3",
+    "angular-epiceditor": "e154/angular-epiceditor#~1.0.1",
+    "ng-ckeditor": "~0.2.1",
+    "ngWig": "ng-wig#~2.3.3",
+    "ng-file-upload": "~10.1.9",
+    "angular-websocket": "~1.0.14",
+    "ng-websocket": "~0.2.1",
+    "textAngular": "~1.4.6",
+    "c3-angular": "~1.0.1"
+  },
+  "resolutions": {
+    "angular": "~1.4"
+  }
+}
