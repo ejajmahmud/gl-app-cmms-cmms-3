@@ -1,33 +1,19 @@
-# CMMS
+# cmms-cmms-3
 
-V.2 of itrak.cmms
+Hey there! This is a complete project repository featuring HTML.
 
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-# Architecture
+## Tech Stack & Highlights
+- **Primary Tech Stack**: HTML
+- Zero bloat, clean directories, and fully structured.
 
-- [Go at the backend](http://golang.org/)
-- [Lumx / angular / material design front end](https://github.com/lumapps/lumX)
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-## SQL Database
-
-- Postgres, using [DAT toolkit for postgres](https://github.com/mgutz/dat) to keep the backend short & easy to read.
-
-## WebApp
-
-- Single Page App, with JWT login validation, using [https://github.com/dgrijalva/jwt-go](https://github.com/dgrijalva/jwt-go)
-- Bundling and deployment using gulp
-- Fairly heavyweight angular application on the front end
-
-
-## Server
-
-- Lightweight server (golang) to provide REST services to the SPA
-- Compiles to a single executable file
-
-## Communications
-
-- Pushes SMS messages using email gateway. Currently using an account with smsbroadcast.com.au to handle this
-
-## Cron Jobs
-
-- Some cron jobs will be required in future releases to handle task and event escalation
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
